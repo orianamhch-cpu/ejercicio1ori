@@ -1,0 +1,90 @@
+body {
+    background-color: #f9e4ea;
+    font-family: Arial, sans-serif;
+    color: #5c4a4f;
+}
+
+.pagina {
+    width: 85%;
+    margin: 30px auto;
+    padding: 25px;
+
+    background-color: #fffafa;
+
+    border: 3px solid #A3CDE6;
+    border-radius: 15px;
+}
+
+h1 {
+    color: #427B99;
+    font-size: 32px;
+}
+
+h2 {
+    color: #756066;
+    font-size: 20px;
+    font-weight: normal;
+}
+.banderas {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 30px 0;
+}
+
+.bandera {
+    text-align: center;
+}
+
+.bandera img {
+    width: 180px;
+    height: 110px;
+    object-fit: cover;
+
+    border: 2px solid #c99aa5;
+    border-radius: 8px;
+}
+
+.bandera p {
+    color: #a75c6e;
+}
+.contenido-tabla {
+    text-align: center;
+}
+
+h3 {
+    color: #427B99;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th {
+    background-color: #d99aa8;
+    color: white;
+    padding: 12px;
+    border: 1px solid #bd7f8e;
+}
+
+td {
+    padding: 10px;
+    border: 1px solid rgb(114, 158, 179) 108, 119);
+}
+
+tr:nth-child(odd) {
+    background-color: rgb(175, 216, 240);
+}
+
+tr:nth-child(even) {
+    background-color: #f1f7ed;
+}
+
+footer {
+    text-align: center;
+    margin-top: 25px;
+    padding-top: 15px;
+    color: #427B99;
+}
